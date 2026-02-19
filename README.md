@@ -24,7 +24,7 @@ Update-LocalAdminAccounts provides a guided terminal interface for IT administra
 Clone or download the repository to a local folder:
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/differentstuff/Update-LocalAdminAccounts
 ```
 
 Ensure all script files are in the same directory:
@@ -130,4 +130,5 @@ $DefaultOutputFolder = "C:\Temp\Logs\LocalAccountAudit"
 - Passwords are handled as SecureString objects
 - Blank password testing is performed safely with a single attempt
 - All actions require explicit confirmation before execution
+
 - Administrative privileges are required for both discovery and remediation
